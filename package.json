@@ -1,0 +1,17 @@
+{
+  "name": "wqu-data-ops-journal",
+  "version": "1.0.0",
+  "description": "Daily Data Science and Operations engineering journal with runnable mini-scripts, SQL/Python/Sheets cheat sheets, and daily logs.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "profile": "node scripts/csv-profiler.mjs",
+    "six-sigma": "node scripts/six-sigma-calc.mjs",
+    "new-log": "node scripts/new-log.mjs"
+  }
+}
